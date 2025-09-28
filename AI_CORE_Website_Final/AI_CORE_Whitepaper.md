@@ -1,0 +1,1 @@
+# AI CORE — Whitepaper (placeholder)\n\nReplace this file with your final PDF named AI_CORE_Whitepaper.pdf
